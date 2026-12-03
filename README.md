@@ -223,6 +223,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/Abhi3620v/leetcode-solution/tree/main/0050-powx-n/) | Medium |
+| [0203-remove-linked-list-elements](https://github.com/Abhi3620v/leetcode-solution/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -307,4 +308,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1122-relative-sort-array](https://github.com/Abhi3620v/leetcode-solution/tree/main/1122-relative-sort-array/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Abhi3620v/leetcode-solution/tree/main/0203-remove-linked-list-elements/) | Easy |
 <!---LeetCode Topics End-->
