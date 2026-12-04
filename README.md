@@ -33,6 +33,7 @@
 | [1584-min-cost-to-connect-all-points](https://github.com/Abhi3620v/leetcode-solution/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Abhi3620v/leetcode-solution/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Abhi3620v/leetcode-solution/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
+| [2906-construct-product-matrix](https://github.com/Abhi3620v/leetcode-solution/tree/main/2906-construct-product-matrix/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Abhi3620v/leetcode-solution/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Abhi3620v/leetcode-solution/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Abhi3620v/leetcode-solution/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
@@ -208,6 +209,7 @@
 | [0523-continuous-subarray-sum](https://github.com/Abhi3620v/leetcode-solution/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/Abhi3620v/leetcode-solution/tree/main/0525-contiguous-array/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/Abhi3620v/leetcode-solution/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [2906-construct-product-matrix](https://github.com/Abhi3620v/leetcode-solution/tree/main/2906-construct-product-matrix/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +232,7 @@
 | [0289-game-of-life](https://github.com/Abhi3620v/leetcode-solution/tree/main/0289-game-of-life/) | Medium |
 | [0498-diagonal-traverse](https://github.com/Abhi3620v/leetcode-solution/tree/main/0498-diagonal-traverse/) | Medium |
 | [0733-flood-fill](https://github.com/Abhi3620v/leetcode-solution/tree/main/0733-flood-fill/) | Easy |
+| [2906-construct-product-matrix](https://github.com/Abhi3620v/leetcode-solution/tree/main/2906-construct-product-matrix/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
